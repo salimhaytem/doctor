@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Amine El Idrissi - Médecin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Dr. Amine El Idrissi</a>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#rendez-vous">Rendez-vous</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#equipe">Équipe</a></li>
+                <li><a href="#temoignages">Témoignages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Dr. Amine El Idrissi</h1>
+                    <p class="specialty">Médecin spécialiste</p>
+                    <p class="welcome-message">Votre santé est notre priorité absolue. Des soins médicaux de qualité dans un environnement chaleureux et professionnel.</p>
+                    <a href="#rendez-vous" class="btn btn-primary">Prendre rendez-vous</a>
+                </div>
+                <div class="hero-image">
+                    <img src="doctor.jpg" alt="Dr. Amine El Idrissi" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section">
+        <div class="container">
+            <h2>À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Parcours professionnel</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>Diplôme de médecine</h4>
+                            <p class="date">2005 - 2012</p>
+                            <p>Faculté de Médecine, Université de [Ville]</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Spécialisation en [Spécialité]</h4>
+                            <p class="date">2012 - 2016</p>
+                            <p>CHU [Nom de l'hôpital]</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>Exercice en cabinet privé</h4>
+                            <p class="date">2016 - Présent</p>
+                            <p>Cabinet médical, [Ville]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <h3>Compétences</h3>
+                    <div class="skill">
+                        <h4>Consultation médicale</h4>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h4>Diagnostic</h4>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <h4>Suivi des patients</h4>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 92%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2>Services médicaux</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Consultation générale</h3>
+                    <p>Bilan de santé complet et diagnostic personnalisé pour tous les patients.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Suivi médical</h3>
+                    <p>Accompagnement personnalisé pour le suivi des traitements et pathologies chroniques.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>Examens médicaux</h3>
+                    <p>Réalisation de divers examens médicaux sur place avec des équipements de pointe.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3>Certificats médicaux</h3>
+                    <p>Établissement de certificats médicaux pour diverses activités sportives et professionnelles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Rendez-vous -->
+    <section id="rendez-vous" class="section">
+        <div class="container">
+            <h2>Prendre rendez-vous</h2>
+            <div class="appointment-container">
+                <form id="appointment-form" class="appointment-form">
+                    <div class="form-group">
+                        <label for="name">Nom complet *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date souhaitée *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Heure souhaitée *</label>
+                        <select id="time" name="time" required>
+                            <option value="">Sélectionnez une heure</option>
+                            <option value="09:00">09:00</option>
+                            <option value="09:30">09:30</option>
+                            <option value="10:00">10:00</option>
+                            <option value="10:30">10:30</option>
+                            <option value="11:00">11:00</option>
+                            <option value="11:30">11:30</option>
+                            <option value="14:00">14:00</option>
+                            <option value="14:30">14:30</option>
+                            <option value="15:00">15:00</option>
+                            <option value="15:30">15:30</option>
+                            <option value="16:00">16:00</option>
+                            <option value="16:30">16:30</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message (optionnel)</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirmer le rendez-vous</button>
+                </form>
+                <div class="appointment-info">
+                    <h3>Horaires d'ouverture</h3>
+                    <div class="opening-hours">
+                        <div class="day">
+                            <span>Lundi - Vendredi</span>
+                            <span>9h00 - 12h30 | 14h00 - 17h30</span>
+                        </div>
+                        <div class="day">
+                            <span>Samedi</span>
+                            <span>9h00 - 12h00</span>
+                        </div>
+                        <div class="day closed">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </div>
+                    </div>
+                    <div class="emergency-info">
+                        <h4>Urgences</h4>
+                        <p>En cas d'urgence en dehors des heures d'ouverture, veuillez composer le <strong>15</strong> ou le <strong>112</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="galerie" class="section bg-light">
+        <div class="container">
+            <h2>Galerie du cabinet</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="gettyimages-2164283068-612x612.jpg" alt="Accueil">
+                    <div class="gallery-overlay">
+                        <h3>Accueil</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="consultation.jpg" alt="Salle de consultation">
+                    <div class="gallery-overlay">
+                        <h3>Salle de consultation</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="material.jpg" alt="Équipement médical">
+                    <div class="gallery-overlay">
+                        <h3>Équipement médical</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="salle.jpg" alt="Salle d'examen">
+                    <div class="gallery-overlay">
+                        <h3>Salle d'examen</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gettyimages-1360278410-612x612.jpg" alt="Equipe medicale">
+                    <div class="gallery-overlay">
+                        <h3>Equipe medicale</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="attente.jpg" alt="Salle attente">
+                    <div class="gallery-overlay">
+                        <h3>Salle attente</h3>
+                    </div>
+                </div>
+            
+             
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Équipe -->
+    <section id="equipe" class="section">
+        <div class="container">
+            <h2>Notre équipe</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="doctor.jpg" alt="Dr. Amine El Idrissi">
+                    </div>
+                    <h3>Dr. Amine El Idrissi</h3>
+                    <p class="position">Médecin spécialiste</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="doctora.jpg" alt="Sophie Martin">
+                    </div>
+                    <h3>Sophie Martin</h3>
+                    <p class="position">Secrétaire médicale</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="doctora2.jpg" alt="Julie Dubois">
+                    </div>
+                    <h3>Julie Dubois</h3>
+                    <p class="position">Infirmière diplômée</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section id="temoignages" class="section bg-light">
+        <div class="container">
+            <h2>Témoignages</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Le Dr. El Idrissi est un médecin à l'écoute et très professionnel. Il prend le temps d'expliquer les diagnostics et les traitements de manière claire."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Thomas L.</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Une équipe médicale exceptionnelle. J'ai été très bien reçu et les soins apportés étaient de grande qualité. Je recommande vivement ce cabinet."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Marie D.</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Rendez-vous facile à obtenir, pas d'attente excessive, et surtout un médecin qui prend vraiment le temps d'écouter. Une excellente expérience globale."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Jean P.</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Coordonnées</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Adresse</h4>
+                            <p>123 Rue de la Santé<br>75000 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+33123456789">+33 1 23 45 67 89</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:contact@drelidrissi.fr">contact@drelidrissi.fr</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Horaires</h4>
+                            <p>Lun-Ven: 9h-12h30 | 14h-17h30<br>Samedi: 9h-12h<br>Dimanche: Fermé</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <h3>Envoyez-nous un message</h3>
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Nom complet *</label>
+                            <input type="text" id="contact-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Sujet</label>
+                            <input type="text" id="contact-subject" name="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615509614!3d48.85837007928747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1642000000000!5m2!1sfr!2sfr" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dr. Amine El Idrissi</h3>
+                    <p>Votre santé est notre priorité. Des soins médicaux de qualité dans un environnement chaleureux et professionnel.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#rendez-vous">Rendez-vous</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contactez-nous</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue de la Santé, 75000 Paris</p>
+                    <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@drelidrissi.fr</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dr. Amine El Idrissi. Tous droits réservés.</p>
+                <div class="footer-links">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Plan du site</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton de retour en haut -->
+    <a href="#" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
